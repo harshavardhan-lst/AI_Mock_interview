@@ -1,5 +1,7 @@
 # AI Mock Interview Platform
 
+For local setup, copy [`server/.env.example`](server/.env.example) to `server/.env`, then fill in the values needed for the features you want to run. Keep `server/.env` out of Git.
+
 An AI-driven mock interview platform designed to help developers prepare for technical interviews. The platform analyzes candidate resumes, tailors questions based on selected roles and difficulty, transcribes spoken answers, supports coding exercises with an embedded Monaco editor, and provides detailed AI-powered feedback.
 
 ---
